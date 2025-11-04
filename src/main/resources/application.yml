@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: helpdeskplus
+
+  data:
+    elasticsearch:
+      client:
+        endpoints: localhost:9200
+
+  security:
+    user:
+      name: user
+      password: 1234
+
+server:
+  port: 8080
